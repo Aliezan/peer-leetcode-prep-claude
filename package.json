@@ -1,0 +1,8 @@
+{
+  "name": "peer-leetcode-prep-claude",
+  "private": true,
+  "description": "Interview prep drills: arrays, Set and Map",
+  "scripts": {
+    "test": "node drills/run-all.js"
+  }
+}
