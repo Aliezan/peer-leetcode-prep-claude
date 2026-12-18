@@ -25,7 +25,19 @@ const { check } = require("../check");
  *   Why:    the second 3 and the second 1 are dropped
  */
 const removeDuplicates = (arr) => {
-  // your code here
+  const set = new Set()
+  const arrayR = []
+
+  for (const v of arr) {
+    if (arr.length !== 0) {
+    set.add(v)
+    }
+  }
+  for (const v of set) {
+    arrayR.push(v)
+  }
+
+  return arrayR
 };
 
 check(removeDuplicates, [

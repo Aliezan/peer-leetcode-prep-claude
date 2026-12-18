@@ -26,7 +26,15 @@ const { check } = require("../check");
  *   Why:    the second 3 (index 3) comes before the second 5 (index 4)
  */
 const firstRepeated = (arr) => {
-  // your code here
+  const set = new Set()
+
+  for (let i = 0; i < arr.length; i++) {
+    if (set.has(arr[i])) {
+      return arr[i]
+    }
+    set.add(arr[i])
+  }
+  return null
 };
 
 check(firstRepeated, [

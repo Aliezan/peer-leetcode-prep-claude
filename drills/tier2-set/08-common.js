@@ -25,7 +25,27 @@ const { check } = require("../check");
  *   Why:    2 and 3 are in both; 2 is listed once even though a has two
  */
 const common = (a, b) => {
-  // your code here
+  const set1 = new Set();
+  const set2 = new Set();
+  const res = [];
+
+
+  for (const v of a) {
+    set1.add(v)
+  }
+
+  for (const v of b) {
+    set2.add(v)
+  }
+
+  const intersection = set1.intersection(set2);
+
+  for (const v of intersection) {
+    res.push(v)
+  }
+
+  return res
+
 };
 
 check(common, [

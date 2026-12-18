@@ -23,7 +23,15 @@ const { check } = require("../check");
  *   Why:    the different values are 1, 2 and 3
  */
 const countUnique = (arr) => {
-  // your code here
+  const set = new Set()
+
+  for (const  v of arr) {
+    if (!set.has(v)) {
+      set.add(v)
+    }
+  }
+
+  return set.size
 };
 
 check(countUnique, [
