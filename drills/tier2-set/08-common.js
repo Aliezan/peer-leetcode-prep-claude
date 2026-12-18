@@ -12,6 +12,18 @@
 
 const { check } = require("../check");
 
+/**
+ * @param {number[]} a   First list. Its order decides the order of the output.
+ *                       Can be empty. May contain repeats.
+ * @param {number[]} b   Second list. Can be empty. May contain repeats.
+ * @returns {number[]}   Values that appear in BOTH a and b, each listed once,
+ *                       in the order they first appear in a. [] if none.
+ *
+ * Example
+ *   Input:  a = [1, 2, 2, 3], b = [2, 3, 4]
+ *   Output: [2, 3]
+ *   Why:    2 and 3 are in both; 2 is listed once even though a has two
+ */
 const common = (a, b) => {
   // your code here
 };

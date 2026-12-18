@@ -11,6 +11,16 @@
 
 const { check } = require("../check");
 
+/**
+ * @param {string} str  Lowercase letters a-z only. Can be empty.
+ * @returns {number}    The INDEX of the first letter that appears exactly once
+ *                      in the whole string, or -1 if there is none.
+ *
+ * Example
+ *   Input:  str = "loveleetcode"
+ *   Output: 2
+ *   Why:    l and o repeat later; v (index 2) appears only once
+ */
 const firstUniqueChar = (str) => {
   // your code here
 };

@@ -13,6 +13,17 @@
 
 const { check } = require("../check");
 
+/**
+ * @param {number[]} arr  The numbers to clean up. Can be empty.
+ *                        Do NOT change this array.
+ * @returns {number[]}    A NEW array with only the first copy of each value,
+ *                        in the same order they first appeared in arr.
+ *
+ * Example
+ *   Input:  arr = [3, 1, 3, 2, 1]
+ *   Output: [3, 1, 2]
+ *   Why:    the second 3 and the second 1 are dropped
+ */
 const removeDuplicates = (arr) => {
   // your code here
 };

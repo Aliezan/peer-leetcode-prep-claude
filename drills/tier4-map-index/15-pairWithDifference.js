@@ -12,6 +12,20 @@
 
 const { check } = require("../check");
 
+/**
+ * @param {number[]} arr              The numbers to search. Can be empty.
+ * @param {number} k                  The difference you want. Always > 0.
+ * @returns {[number, number] | null} [earlierIndex, laterIndex] of the first
+ *                                    pair you can complete walking left to
+ *                                    right where bigger - smaller === k,
+ *                                    or null if there is none.
+ *                                    These are INDICES, not values.
+ *
+ * Example
+ *   Input:  arr = [1, 7, 5, 9], k = 2
+ *   Output: [1, 2]
+ *   Why:    standing on 5 (index 2), its partner 7 (index 1) gives 7 - 5 = 2
+ */
 const pairWithDifference = (arr, k) => {
   // your code here
 };

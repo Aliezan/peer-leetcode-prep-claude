@@ -10,6 +10,17 @@
 
 const { check } = require("../check");
 
+/**
+ * @param {string} str              Lowercase letters a-z only. Can be empty.
+ * @returns {Map<string, number>}   letter -> how many times it appears.
+ *                                  Letters appear in the Map in the order they
+ *                                  are first seen. Empty Map for "".
+ *
+ * Example
+ *   Input:  str = "banana"
+ *   Output: Map { "b" => 1, "a" => 3, "n" => 2 }
+ *   Why:    b once, a three times, n twice
+ */
 const countLetters = (str) => {
   // your code here
 };

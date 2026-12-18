@@ -14,6 +14,17 @@
 
 const { check } = require("../check");
 
+/**
+ * @param {number[]} arr     The numbers to walk through, left to right.
+ *                           Can be empty. May contain negatives.
+ * @returns {number | null}  The first VALUE (not index) that shows up a second
+ *                           time, or null if no value repeats.
+ *
+ * Example
+ *   Input:  arr = [5, 3, 4, 3, 5]
+ *   Output: 3
+ *   Why:    the second 3 (index 3) comes before the second 5 (index 4)
+ */
 const firstRepeated = (arr) => {
   // your code here
 };

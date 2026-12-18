@@ -11,6 +11,19 @@
 
 const { check } = require("../check");
 
+/**
+ * @param {string} note     The text you want to write.
+ *                          Lowercase letters a-z only. Can be empty.
+ * @param {string} letters  The letters you have. Each one can be used ONCE.
+ *                          Lowercase letters a-z only. Can be empty.
+ * @returns {boolean}       true if every letter of note can be taken from
+ *                          letters, else false.
+ *
+ * Example
+ *   Input:  note = "aa", letters = "ab"
+ *   Output: false
+ *   Why:    note needs two a's, but letters only has one
+ */
 const canBuild = (note, letters) => {
   // your code here
 };

@@ -13,6 +13,17 @@
 
 const { check } = require("../check");
 
+/**
+ * @param {number[]} arr     The numbers to count. Can be empty.
+ *                           May contain negatives. The tests never have a tie.
+ * @returns {number | null}  The VALUE that appears most often,
+ *                           or null for an empty array.
+ *
+ * Example
+ *   Input:  arr = [1, 3, 3, 2, 3, 1]
+ *   Output: 3
+ *   Why:    3 appears 3 times, 1 appears 2 times, 2 appears once
+ */
 const mostFrequent = (arr) => {
   // your code here
 };

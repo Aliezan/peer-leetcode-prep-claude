@@ -12,6 +12,16 @@
 
 const { check } = require("../check");
 
+/**
+ * @param {number[]} arr  The numbers to look through.
+ *                        Can be empty. May contain negatives and repeats.
+ * @returns {number}      How many DIFFERENT values arr has. 0 for an empty array.
+ *
+ * Example
+ *   Input:  arr = [1, 2, 2, 3, 3, 3]
+ *   Output: 3
+ *   Why:    the different values are 1, 2 and 3
+ */
 const countUnique = (arr) => {
   // your code here
 };

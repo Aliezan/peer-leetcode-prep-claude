@@ -10,6 +10,17 @@
 
 const { check } = require("../check");
 
+/**
+ * @param {string} a     First word. Lowercase letters a-z only. Can be empty.
+ * @param {string} b     Second word. Lowercase letters a-z only. Can be empty.
+ * @returns {boolean}    true if a and b use exactly the same letters the same
+ *                       number of times (order doesn't matter), else false.
+ *
+ * Example
+ *   Input:  a = "listen", b = "silent"
+ *   Output: true
+ *   Why:    both have one each of e, i, l, n, s, t
+ */
 const isAnagram = (a, b) => {
   // your code here
 };

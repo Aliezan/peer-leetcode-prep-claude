@@ -11,6 +11,18 @@
 
 const { check } = require("../check");
 
+/**
+ * @param {number[]} arr              The numbers to walk through, left to right.
+ *                                    Can be empty. May contain negatives.
+ * @returns {[number, number] | null} [firstIndex, secondIndex] of the first
+ *                                    value that repeats, or null if none does.
+ *                                    These are INDICES, not values.
+ *
+ * Example
+ *   Input:  arr = [7, 3, 9, 3, 7]
+ *   Output: [1, 3]
+ *   Why:    3 is the first value to repeat: first at index 1, again at index 3
+ */
 const firstRepeatPositions = (arr) => {
   // your code here
 };

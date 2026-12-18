@@ -13,6 +13,18 @@
 
 const { check } = require("../check");
 
+/**
+ * @param {number[]} arr  The numbers to check. Can be empty.
+ * @param {number} k      The largest gap allowed between the two copies.
+ *                        Always >= 0.
+ * @returns {boolean}     true if some value appears twice at indices i and j
+ *                        where j - i <= k, else false.
+ *
+ * Example
+ *   Input:  arr = [1, 2, 3, 1], k = 3
+ *   Output: true
+ *   Why:    the 1s are at index 0 and 3, a gap of 3, which is <= 3
+ */
 const nearbyDuplicate = (arr, k) => {
   // your code here
 };
